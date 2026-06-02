@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jaynesh Shingala - Premium Full Stack Software Engineer Portfolio. Specializing in high-performance web applications, API design, database architecture, and business automation.">
+  <meta name="keywords" content="Jaynesh Shingala, Full Stack Developer, Software Engineer, Web Developer, React Developer, Node.js, TypeScript, PostgreSQL, Portfolio, Software Agency">
+  <meta name="author" content="Jaynesh Shingala">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jayneshshingala.dev/">
+  <meta property="og:title" content="Jaynesh Shingala | Full Stack Software Engineer">
+  <meta property="og:description" content="Building scalable web applications, secure APIs, and custom business automation systems. Check out my featured client projects.">
+  <meta property="og:image" content="https://jayneshshingala.dev/og-image.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Jaynesh Shingala | Full Stack Software Engineer">
+  <meta property="twitter:description" content="Building scalable web applications, secure APIs, and custom business automation systems. Check out my featured client projects.">
+
+  <title>Jaynesh Shingala | Full Stack Software Engineer</title>
+
+  <!-- Preconnect to Font Servers -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Custom Glow Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Glowing Background Backdrops (Ambient Lighting) -->
+  <div class="glow-backdrop-container">
+    <div class="glow-bg glow-bg-1"></div>
+    <div class="glow-bg glow-bg-2"></div>
+    <div class="glow-bg glow-bg-3"></div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header>
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#" class="logo" id="navLogo">
+          <div class="logo-dot"></div>
+          JS<span>HINGALA</span>
+        </a>
+        
+        <nav class="nav-links">
+          <a href="#hero" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#why">Process</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-secondary btn-sm">Let's Talk</a>
+        </div>
+
+        <button class="mobile-menu-btn" aria-label="Toggle Menu" id="mobileMenuBtn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#hero" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#why">Process</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">Let's Talk</a>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <div class="hero-content reveal">
+            <div class="hero-subtitle">
+              <span class="hero-badge-pulse"></span> Available for Premium Contracts & Custom Builds
+            </div>
+            
+            <h1 class="hero-title">
+              Jaynesh Shingala<br>
+              <span class="typed-text">Full Stack Software Engineer</span>
+            </h1>
+            
+            <p class="hero-desc">
+              Building scalable web applications, business automation pipelines, and high-performance system architectures that drive business growth.
+            </p>
+            
+            <div class="hero-ctas">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-num" id="statYears">5<span>+</span></div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num" id="statApps">20<span>+</span></div>
+                <div class="stat-label">Shipped Products</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num" id="statSuccess">100<span>%</span></div>
+                <div class="stat-label">Success Rate</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Widget (CSS Dashboard) -->
+          <div class="hero-visual reveal reveal-delay-2">
+            <div class="visual-canvas">
+              <div class="canvas-header">
+                <div class="canvas-dots">
+                  <div class="canvas-dot red"></div>
+                  <div class="canvas-dot yellow"></div>
+                  <div class="canvas-dot green"></div>
+                </div>
+                <div class="canvas-title">System status: Active</div>
+              </div>
+              
+              <div class="canvas-body">
+                <div class="code-snippet">
+                  <span class="code-comment">// Core Architecture</span><br>
+                  <span class="code-keyword">const</span> service = <span class="code-keyword">new</span> <span class="code-function">ApplicationStack</span>({<br>
+                  <span class="code-indent-1">engine: <span class="code-string">"NextJS/React"</span>,</span><br>
+                  <span class="code-indent-1">db: <span class="code-string">"PostgreSQL"</span>,</span><br>
+                  <span class="code-indent-1">scaling: <span class="code-keyword">true</span></span><br>
+                  });<br>
+                  <span class="code-keyword">await</span> service.<span class="code-function">deploy</span>(<span class="code-string">"AWS_EC2"</span>);
+                </div>
+                
+                <div class="canvas-chart">
+                  <div class="chart-title">Server Performance</div>
+                  <div class="chart-bar-container">
+                    <div class="chart-bar-item">
+                      <div class="chart-bar-label">API Load</div>
+                      <div class="chart-bar-fill" style="width: 85%;"></div>
+                    </div>
+                    <div class="chart-bar-item">
+                      <div class="chart-bar-label">DB Query</div>
+                      <div class="chart-bar-fill" style="width: 95%;"></div>
+                    </div>
+                    <div class="chart-bar-item">
+                      <div class="chart-bar-label">Uptime</div>
+                      <div class="chart-bar-fill" style="width: 99%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Badges -->
+            <div class="floating-badge badge-1">
+              <svg class="floating-badge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              <div class="floating-badge-text">Secure API</div>
+            </div>
+            
+            <div class="floating-badge badge-2">
+              <svg class="floating-badge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+              <div class="floating-badge-text">99+ LightHouse</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Architecting Enterprise Digital Assets</h2>
+          <p class="section-desc">Writing performant backend systems and visual client interfaces, bridging the gap between product strategy and clean code.</p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Introduction Card -->
+          <div class="about-info reveal">
+            <h3 class="about-intro-title">Who I Am</h3>
+            <p class="about-p">
+              I am a professional Full Stack Software Engineer. I design, test, build, and support production-ready web applications, complex database models, API systems, and process automations that scale under pressure.
+            </p>
+            <p class="about-p">
+              My engineering philosophy focuses on simplicity, codebase maintainability, security, and exceptional performance metrics.
+            </p>
+            
+            <div class="about-highlight-grid">
+              
+              <div class="about-highlight-card">
+                <svg class="about-card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                <div class="about-card-title">Full Stack Dev</div>
+                <div class="about-card-desc">End-to-end web architectures optimized for speed and utility.</div>
+              </div>
+              
+              <div class="about-highlight-card">
+                <svg class="about-card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                <div class="about-card-title">Database Design</div>
+                <div class="about-card-desc">Robust relational layouts built for query optimization.</div>
+              </div>
+
+              <div class="about-highlight-card">
+                <svg class="about-card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                <div class="about-card-title">API Integration</div>
+                <div class="about-card-desc">Clean, secure, and documented REST endpoints.</div>
+              </div>
+
+              <div class="about-highlight-card">
+                <svg class="about-card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                <div class="about-card-title">Performance</div>
+                <div class="about-card-desc">Zero bloat, efficient caching, and clean execution cycles.</div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Technical Skills Tab Container -->
+          <div class="skills-wrapper reveal reveal-delay-2">
+            <div class="skills-container" id="skillsTabsContainer">
+              <h3 class="about-intro-title" style="margin-bottom: 1.5rem; font-size: 1.4rem;">Tech Stack Matrix</h3>
+              
+              <div class="skills-tabs">
+                <button class="skills-tab-btn active" data-tab="frontend" id="tabFrontend">Frontend</button>
+                <button class="skills-tab-btn" data-tab="backend" id="tabBackend">Backend</button>
+                <button class="skills-tab-btn" data-tab="database" id="tabDatabase">Database</button>
+                <button class="skills-tab-btn" data-tab="devops" id="tabDevops">DevOps</button>
+              </div>
+
+              <!-- Frontend Skills -->
+              <div class="skills-pane active" id="skills-frontend">
+                <div class="skills-grid-layout">
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <div class="skill-name">HTML5</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <div class="skill-name">CSS3</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <div class="skill-name">JavaScript</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <div class="skill-name">TypeScript</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                    </div>
+                    <div class="skill-name">React</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <div class="skill-name">Next.js</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Backend Skills -->
+              <div class="skills-pane" id="skills-backend">
+                <div class="skills-grid-layout">
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <div class="skill-name">Node.js</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <div class="skill-name">Express.js</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <div class="skill-name">REST APIs</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Database Skills -->
+              <div class="skills-pane" id="skills-database">
+                <div class="skills-grid-layout">
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+                    </div>
+                    <div class="skill-name">PostgreSQL</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+                    </div>
+                    <div class="skill-name">MySQL</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- DevOps Skills -->
+              <div class="skills-pane" id="skills-devops">
+                <div class="skills-grid-layout">
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                    </div>
+                    <div class="skill-name">Docker</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <div class="skill-name">Git</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <div class="skill-name">GitHub</div>
+                  </div>
+                  <div class="skill-tag-item">
+                    <div class="skill-icon-wrap">
+                      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                    </div>
+                    <div class="skill-name">AWS</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <span class="section-tag">Services Offered</span>
+          <h2 class="section-title">Production-Grade Services</h2>
+          <p class="section-desc">Providing premium engineering consultancy and custom developments tailored for modern web apps and automated integrations.</p>
+        </div>
+
+        <div class="services-grid">
+          
+          <!-- Service 1 -->
+          <div class="service-card reveal">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+            <h3 class="service-title">Custom Web Apps</h3>
+            <p class="service-desc">End-to-end design, modular programming, and delivery of fast web software using TypeScript, React, and Node.js.</p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card reveal reveal-delay-1">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+            <h3 class="service-title">Business Websites</h3>
+            <p class="service-desc">Highly polished corporate websites built on semantic code architectures to establish premium credibility for client brands.</p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card reveal reveal-delay-2">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2h-2a2 2 0 00-2 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+            <h3 class="service-title">Admin Dashboards</h3>
+            <p class="service-desc">Custom administrative systems complete with dynamic telemetry, detailed tables, interactive charts, and role-based permissions.</p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card reveal">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+            <h3 class="service-title">API Integration</h3>
+            <p class="service-desc">Building clean API endpoints, secure auth, webhooks, and integrating external platforms (Stripe, Twilio, Salesforce).</p>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card reveal reveal-delay-1">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+            <h3 class="service-title">Database Design</h3>
+            <p class="service-desc">Relational architecture design, foreign key grids, indexes, and partition schemes for heavy read/write volumes.</p>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card reveal reveal-delay-2">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            <h3 class="service-title">Performance Tuning</h3>
+            <p class="service-desc">Speed optimization, database query debugging, memory leak patching, lazy loading systems, and edge caching configurations.</p>
+          </div>
+
+          <!-- Service 7 (SaaS) -->
+          <div class="service-card reveal">
+            <svg class="service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+            <h3 class="service-title">SaaS Product Dev</h3>
+            <p class="service-desc">Formulating subscription pipelines, multi-tenant databases, transactional systems, and feature gate controls.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="projects" id="projects">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <span class="section-tag">Case Studies</span>
+          <h2 class="section-title">Completed Client Projects</h2>
+          <p class="section-desc">Explore a selection of high-performance business applications and enterprise solutions built for real clients.</p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1: Agency Portfolio -->
+          <article class="project-card reveal">
+            <!-- Dynamic CSS Code Mockup -->
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">agency_portfolio.js</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">import</span> { Layout } <span class="code-keyword">from</span> <span class="code-string">"ui/grid"</span>;</div>
+              <div class="code-line"><span class="code-keyword">const</span> design = <span class="code-keyword">new</span> <span class="code-function">GlassLayout</span>({</div>
+              <div class="code-line code-indent-1">theme: <span class="code-string">"modern_dark"</span>,</div>
+              <div class="code-line code-indent-1">animations: <span class="code-string">"fluid"</span></div>
+              <div class="code-line">});</div>
+              <div class="code-line">design.<span class="code-function">injectScrollreveal</span>();</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 1,420 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Live</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">Agency Portfolio</h3>
+              <p class="project-desc">
+                A high-performance agency website featuring glassmorphic designs, fluid layout containers, and premium visual components to drive credibility and user trust.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">IntersectionObserver</span>
+              </div>
+              <a href="https://agency-portfolio-murex.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: ASH Deployment -->
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">ash_deploy_orchestrator.rs</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">pub fn</span> <span class="code-function">orchestrate</span>(server: &<span class="code-keyword">str</span>) -> Result<()> {</div>
+              <div class="code-line code-indent-1"><span class="code-keyword">let</span> deploy = <span class="code-keyword">super</span>::<span class="code-function">load_env</span>()?;</div>
+              <div class="code-line code-indent-1">deploy.<span class="code-function">provision_node</span>(<span class="code-string">"AWS"</span>)?;</div>
+              <div class="code-line code-indent-1">Ok(())</div>
+              <div class="code-line">}</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 8,760 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Active</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">ASH Deployment</h3>
+              <p class="project-desc">
+                An automated cloud deployment orchestrator dashboard showcasing server load trackers, real-time log ingestion, and build status pipelines.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Next.js</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">AWS</span>
+                <span class="tech-badge">Tailwind</span>
+              </div>
+              <a href="https://ash-deployment-pbq6.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: KS LunaLoop -->
+          <article class="project-card reveal">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">lunaloop_workflow.ts</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">type</span> NodeLink = { from: <span class="code-keyword">string</span>; to: <span class="code-keyword">string</span> };</div>
+              <div class="code-line"><span class="code-keyword">const</span> flow = <span class="code-keyword">new</span> <span class="code-function">AssetPipeline</span>({</div>
+              <div class="code-line code-indent-1">db: postgresClient,</div>
+              <div class="code-line code-indent-1">nodes: [<span class="code-string">"input"</span>, <span class="code-string">"ai_loop"</span>, <span class="code-string">"output"</span>]</div>
+              <div class="code-line">});</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 4,320 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Live</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">KS LunaLoop</h3>
+              <p class="project-desc">
+                Creative asset workflow automation and looping automation dashboard displaying interactive node interfaces and analytics.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">TypeScript</span>
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Express.js</span>
+                <span class="tech-badge">PostgreSQL</span>
+              </div>
+              <a href="https://ks-lunaloop.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Kakadiya Automobiles -->
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">automobiles_inventory.sql</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">SELECT</span> cars.id, cars.make, status.name</div>
+              <div class="code-line"><span class="code-keyword">FROM</span> cars</div>
+              <div class="code-line"><span class="code-keyword">JOIN</span> status <span class="code-keyword">ON</span> cars.status_id = status.id</div>
+              <div class="code-line"><span class="code-keyword">WHERE</span> cars.available = <span class="code-keyword">true</span></div>
+              <div class="code-line"><span class="code-keyword">ORDER BY</span> cars.price <span class="code-keyword">DESC</span>;</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 12,450 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Live</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">Kakadiya Automobiles</h3>
+              <p class="project-desc">
+                Full stack vehicle catalog and service booking system containing complex search filters, admin console, and SMS notifications.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express.js</span>
+                <span class="tech-badge">PostgreSQL</span>
+              </div>
+              <a href="https://www.kakadiyaautomobiles.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5: Siphonic Innovations -->
+          <article class="project-card reveal">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">hydrology_calculator.js</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">function</span> <span class="code-function">calcFlowRate</span>(diameter, velocity) {</div>
+              <div class="code-line code-indent-1"><span class="code-keyword">const</span> area = Math.PI * Math.pow((diameter / 2), 2);</div>
+              <div class="code-line code-indent-1"><span class="code-keyword">return</span> area * velocity;</div>
+              <div class="code-line">}</div>
+              <div class="code-line"><span class="code-keyword">export</span> { calcFlowRate };</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 980 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Live</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">Siphonic Innovations</h3>
+              <p class="project-desc">
+                Corporate marketing platform for a leading engineering solution, highlighting complex layout grids, interactive scroll maps, and dynamic calculators.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Web Animations</span>
+              </div>
+              <a href="https://siphonic-innovations.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6: Naya Finnvision -->
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">tax_projection_engine.py</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">def</span> <span class="code-function">compute_yield</span>(balance, rate, compounding):</div>
+              <div class="code-line code-indent-1">factor = 1 + (rate / compounding)</div>
+              <div class="code-line code-indent-1">yield_val = balance * (factor ** compounding)</div>
+              <div class="code-line code-indent-1"><span class="code-keyword">return</span> yield_val - balance</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 15,200 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Active</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">Naya Finnvision</h3>
+              <p class="project-desc">
+                Premium financial tracking platform containing SVG chart reports, tax projection engines, and multi-user dashboard controls.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">TypeScript</span>
+                <span class="tech-badge">Next.js</span>
+                <span class="tech-badge">PostgreSQL</span>
+              </div>
+              <a href="https://nayafinnvision.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 7: Divyankar Education -->
+          <article class="project-card reveal">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">student_portal_api.go</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">func</span> <span class="code-function">GetGrades</span>(w http.ResponseWriter, r *http.Request) {</div>
+              <div class="code-line code-indent-1">id := r.URL.Query().<span class="code-function">Get</span>(<span class="code-string">"student_id"</span>)</div>
+              <div class="code-line code-indent-1">grades := db.<span class="code-function">FetchGrades</span>(id)</div>
+              <div class="code-line code-indent-1">json.<span class="code-function">NewEncoder</span>(w).<span class="code-function">Encode</span>(grades)</div>
+              <div class="code-line">}</div>
+              <div class="tech-spec-bar">
+                <div>LOC: 19,800 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Live</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">Divyankar Education</h3>
+              <p class="project-desc">
+                Enterprise school management system and student portal featuring progress charts, attendance registries, and exam scheduling modules.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express.js</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">React</span>
+              </div>
+              <a href="https://divyankar-education.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 8: Image Care -->
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-visual-header">
+              <div class="canvas-dots">
+                <div class="canvas-dot red"></div>
+                <div class="canvas-dot yellow"></div>
+                <div class="canvas-dot green"></div>
+              </div>
+              <div class="canvas-title">image_compression.py</div>
+            </div>
+            <div class="project-visual-body">
+              <div class="code-line"><span class="code-keyword">def</span> <span class="code-function">optimize_assets</span>(path, quality=85):</div>
+              <div class="code-line code-indent-1">img = Image.<span class="code-function">open</span>(path)</div>
+              <div class="code-line code-indent-1">img.<span class="code-function">save</span>(path, optimize=True, quality=quality)</div>
+              <div class="code-line code-indent-1"><span class="code-keyword">return</span> <span class="code-keyword">True</span></div>
+              <div class="tech-spec-bar">
+                <div>LOC: 3,120 lines</div>
+                <div class="spec-status"><span class="status-dot"></span> Active</div>
+              </div>
+            </div>
+            
+            <div class="project-info">
+              <h3 class="project-title">Image Care</h3>
+              <p class="project-desc">
+                Web-based graphics rendering dashboard featuring fast filtering matrices, grid management modules, and automatic compression pipelines.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">TypeScript</span>
+                <span class="tech-badge">CSS Grid</span>
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Docker</span>
+              </div>
+              <a href="https://imagecare.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-link-btn">
+                Live Demo
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY WORK WITH ME SECTION -->
+    <section class="why" id="why">
+      <div class="container">
+        
+        <div class="section-header reveal">
+          <span class="section-tag">Value Proposition</span>
+          <h2 class="section-title">Why Partner With Me</h2>
+          <p class="section-desc">Every line of code I write is geared toward solving your primary business problems and creating smooth, fast user experiences.</p>
+        </div>
+
+        <div class="why-grid">
+          
+          <!-- Card 1 -->
+          <div class="why-card reveal">
+            <div class="why-icon-wrap">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+            </div>
+            <h3 class="why-card-title">Clean Code</h3>
+            <p class="why-card-desc">Readable, document-heavy modular logic following strict OOP and SOLID patterns to guarantee smooth project transfers.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="why-card reveal reveal-delay-1">
+            <div class="why-icon-wrap">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+            </div>
+            <h3 class="why-card-title">Scalable Architecture</h3>
+            <p class="why-card-desc">Architecting robust database tables, index matrices, caching systems, and microservices to support high user traffic scaling.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="why-card reveal reveal-delay-2">
+            <div class="why-icon-wrap">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+            </div>
+            <h3 class="why-card-title">Responsive Design</h3>
+            <p class="why-card-desc">Fluid grids and media queries to look premium and operate smoothly on small mobile displays up to massive 4K visual environments.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="why-card reveal">
+            <div class="why-icon-wrap">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <h3 class="why-card-title">Fast Delivery</h3>
+            <p class="why-card-desc">Utilizing rapid boilerplates, clean automation, and automated test coverages to execute features fast without compromising safety.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="why-card reveal reveal-delay-1">
+            <div class="why-icon-wrap">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            </div>
+            <h3 class="why-card-title">Long-Term Support</h3>
+            <p class="why-card-desc">Post-launch bug monitoring, server checks, security auditing, and design additions to keep systems fully optimized.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="why-card reveal reveal-delay-2">
+            <div class="why-icon-wrap">
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <h3 class="why-card-title">Business Solutions</h3>
+            <p class="why-card-desc">Focusing beyond the code syntax. Designing system user flows to reduce customer churn, speed up transactions, and save costs.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+      <div class="container">
+        
+        <div class="contact-grid">
+          
+          <div class="contact-info-wrap reveal">
+            <div>
+              <span class="section-tag">Get in Touch</span>
+              <h2 class="section-title" style="margin-bottom: 1rem;">Let's Build Something Premium</h2>
+              <p class="contact-info-header-desc">
+                Have a client project, a custom SaaS build, or want to discuss a software engineering contract? Get in touch and let's construct a reliable solution.
+              </p>
+            </div>
+
+            <div class="contact-details">
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <span class="contact-label">Email Me</span>
+                  <span class="contact-value"><a href="mailto:shingala.jaynesh@gmail.com">shingala.jaynesh@gmail.com</a></span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <span class="contact-label">Call / WhatsApp</span>
+                  <span class="contact-value"><a href="tel:+918320594829">+91 8320594829</a></span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Gujarat, India</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-socials">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.197 22 16.44 22 12.017 22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+              <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">
+                <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form Panel -->
+          <div class="contact-form-wrap reveal reveal-delay-2">
+            <div class="contact-form-card">
+              <form id="contactForm" novalidate>
+                
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                    <span class="error-message">Name is required.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                    <span class="error-message">Valid email is required.</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required>
+                  <span class="error-message">Subject is required.</span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="message" class="form-label">Message Details</label>
+                  <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your product requirements..." required></textarea>
+                  <span class="error-message">Message details are required.</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="submitBtn" style="width: 100%;">
+                  Send Message
+                </button>
+
+                <div class="form-status" id="statusMessage"></div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-dot"></div>
+            JS<span>HINGALA</span>
+          </a>
+          <p class="footer-tagline">
+            SaaS development, API scaling, and high-performance database architectures engineered for commercial success.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Engineering</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Featured Case Studies</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Social Channels</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li>
+            <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Network</a></li>
+            <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter / X</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Jaynesh Shingala. All rights reserved. Built with pure HTML/CSS/JS.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

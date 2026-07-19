@@ -21,19 +21,19 @@ document.addEventListener('DOMContentLoaded', () => {
 function initCustomCursor() {
   const cursor = document.querySelector('.custom-cursor');
   const dot = document.querySelector('.custom-cursor-dot');
-  
+
   if (!cursor || !dot) return;
 
   let mouseX = 0;
   let mouseY = 0;
   let cursorX = 0;
   let cursorY = 0;
-  
+
   // Track mouse coordinates
   window.addEventListener('mousemove', (e) => {
     mouseX = e.clientX;
     mouseY = e.clientY;
-    
+
     // Dot moves instantly
     dot.style.left = `${mouseX}px`;
     dot.style.top = `${mouseY}px`;
@@ -43,14 +43,14 @@ function initCustomCursor() {
   const tick = () => {
     const dx = mouseX - cursorX;
     const dy = mouseY - cursorY;
-    
+
     // Adjust interpolation speed (0.15 is smooth)
     cursorX += dx * 0.15;
     cursorY += dy * 0.15;
-    
+
     cursor.style.left = `${cursorX}px`;
     cursor.style.top = `${cursorY}px`;
-    
+
     requestAnimationFrame(tick);
   };
   tick();
@@ -80,13 +80,13 @@ function initScrollEffects() {
   window.addEventListener('scroll', () => {
     const scrollTop = window.scrollY;
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    
+
     // 1. Scroll Progress Bar
     if (docHeight > 0) {
       const scrollPercent = (scrollTop / docHeight) * 100;
       progressBar.style.width = `${scrollPercent}%`;
     }
-    
+
     // 2. Sticky Header shrinking
     if (scrollTop > 50) {
       header.classList.add('scrolled');
@@ -170,7 +170,7 @@ function initTypingEffect() {
     'API & Integration Architect',
     'Database Performance Specialist'
   ];
-  
+
   let phraseIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
@@ -178,9 +178,9 @@ function initTypingEffect() {
 
   const type = () => {
     const currentPhrase = phrases[phraseIndex];
-    
+
     if (isDeleting) {
-      target.textContent = currentPhrase.substring(0, charIndex - 1);
+      target.textContent = currentPhrase.substring(0, charIndex - 1) || '\u200B';
       charIndex--;
       typeSpeed = 40; // delete faster
     } else {
@@ -216,11 +216,11 @@ function initSkillsTabs() {
   tabs.forEach(tab => {
     tab.addEventListener('click', () => {
       const category = tab.getAttribute('data-tab');
-      
+
       // Deactivate current tabs
       tabs.forEach(t => t.classList.remove('active'));
       panes.forEach(p => p.classList.remove('active'));
-      
+
       // Activate clicked
       tab.classList.add('active');
       const targetPane = document.getElementById(`skills-${category}`);
@@ -235,24 +235,24 @@ function initSkillsTabs() {
  * Vercel-like Hover Radial Gradient Glow Effects for Cards
  */
 function initCardGlowEffects() {
-  const cards = document.querySelectorAll('.project-card, .service-card, .why-card, .visual-canvas');
+  const cards = document.querySelectorAll('.project-card, .service-card, .why-card, .visual-canvas, .timeline-card');
 
   cards.forEach(card => {
     card.addEventListener('mousemove', (e) => {
       const rect = card.getBoundingClientRect();
       const x = e.clientX - rect.left; // x position inside element
       const y = e.clientY - rect.top;  // y position inside element
-      
+
       // Inject radial background positioning into inline styles
       card.style.setProperty('--mouse-x', `${x}px`);
       card.style.setProperty('--mouse-y', `${y}px`);
-      
+
       // Also apply a subtle 3D tilt effect for premium responsiveness
       const centerX = rect.width / 2;
       const centerY = rect.height / 2;
       const rotateX = ((centerY - y) / centerY) * 4; // limit rotation to 4 deg
       const rotateY = ((x - centerX) / centerX) * 4;
-      
+
       card.style.transform = `perspective(1000px) translateY(-5px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
     });
 
@@ -318,7 +318,7 @@ function initContactForm() {
   // Handle Submit
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    
+
     let isFormValid = true;
     inputs.forEach(input => {
       if (!validateField(input)) {
@@ -342,11 +342,11 @@ function initContactForm() {
       submitBtn.disabled = false;
       submitBtn.style.opacity = '1';
       submitBtn.textContent = 'Send Message';
-      
+
       // Success feedback
       statusMessage.className = 'form-status success';
       statusMessage.textContent = 'Thank you! Your message has been sent successfully. Jaynesh will get back to you shortly.';
-      
+
       form.reset();
     }, 1800);
   });
